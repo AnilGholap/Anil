@@ -6,18 +6,4 @@ test("Facebook",async ({page}) =>{
     await expect (text).toBeVisible();
     await expect (text).toContainText("Log in to Facebook");
     console.log("Text displayed:", text);
-    
-    
-
 })
-
-try {
-    text.toBe();
-    
-}
-catch(error){
-
-    console.log("Error Message:", error.message);
-    console.log("Error Name:",error.name);
-
-}
