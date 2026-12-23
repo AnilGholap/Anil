@@ -1,7 +1,7 @@
 
 import {test, expect} from '@playwright/test';
 
-test.only ("Second TC", async({page})=>{
+test ("Second TC", async({page})=>{
 
     await page.goto("https://orangehrm.com/");
     console.log("Navigated to OrangeHRM");
