@@ -95,7 +95,7 @@ test("Get All Frames", async ({ page }) => {
 // 4. HANDLE NESTED IFRAMES
 // ======================================================
 
-test.only("Nested Frame", async ({ page }) => {
+test("Nested Frame", async ({ page }) => {
 
     // Open the application
     await page.goto("https://demo.automationtesting.in/Frames.html");

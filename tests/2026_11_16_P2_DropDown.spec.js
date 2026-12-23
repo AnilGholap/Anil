@@ -107,7 +107,7 @@ test("Handle Dynamic Dropdown", async ({ page }) => {
 });
 
 
-test.only("Page screesnht", async ({ page }) => {
+test("Page screesnht", async ({ page }) => {
 
     //selenium
 
