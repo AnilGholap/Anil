@@ -52,7 +52,7 @@ test("XPath by Text - Automation Demo", async ({ page }) => {
 // TEST CASE 2 - XPATH BY TEXT - FACEBOOK
 // ============================================================
 
-test.only("XPath by Text - Facebook", async ({ page }) => {
+test("XPath by Text - Facebook", async ({ page }) => {
 
     // Navigate to Facebook
     await page.goto("https://www.facebook.com/");

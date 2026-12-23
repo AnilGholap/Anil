@@ -50,7 +50,7 @@ test("Built-in Locators - Textbox using getByRole()", async ({ page }) => {
 // Example 2 - getByRole() with Multiple Elements
 // ======================================================
 
-test.only("Built-in Locators - getByRole()", async ({ page }) => {
+test("Built-in Locators - getByRole()", async ({ page }) => {
 
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 

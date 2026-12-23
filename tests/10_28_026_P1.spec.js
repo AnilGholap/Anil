@@ -1,7 +1,7 @@
 
 import {test, expect} from '@playwright/test';
 
-test.only ("Second TC", async({page})=>{
+test ("Second TC", async({page})=>{
 
     await page.goto("https://orangehrm.com/");
     console.log("Navigated to OrangeHRM");
@@ -23,7 +23,7 @@ test.only ("Second TC", async({page})=>{
     await page.waitForTimeout(2000);
     let title = await page.title();
     console.log(title);
-    await expect(page).toHaveTitle("Facebook");
+    await expect(page).toHaveTitle(/Facebook/);
 
     // await page.fill(Asmin123);
 

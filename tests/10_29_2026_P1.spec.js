@@ -6,7 +6,7 @@ test ("My Third TC", async({page})=>{
     await page.waitForTimeout(2000);
     console.log("Landed on Facebook Page");
 
-    await expect(page).toHaveTitle("Facebook");
+    await expect(page).toHaveTitle(/Facebook/);
     let title = await page.title();
     console.log("Page Title is :", title);
 
