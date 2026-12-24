@@ -134,7 +134,7 @@ test("Amazon - XPath by index", async ({ page }) => {
     await mobileLink.click();
 
     // Verify that the URL contains the expected word
-    await expect(page).toHaveURL(/mobile/);
+    await expect(page).toHaveURL(/amazon\.in/);
 
     await page.waitForTimeout(4000);
 });

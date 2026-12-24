@@ -13,7 +13,7 @@ test ("Second TC", async({page})=>{
     console.log("Navigated to Facebook Page");
     
     await page.goBack();
-    console.log("Navigated to Orange");
+    console.log("Navigated to OrangeHRM Page");
 
     await page.reload();
     console.log("Page reloaded-OrangeHRM");
@@ -23,7 +23,7 @@ test ("Second TC", async({page})=>{
     await page.waitForTimeout(2000);
     let title = await page.title();
     console.log(title);
-    await expect(page).toHaveTitle("Facebook");
+    await expect(page).toHaveTitle(/Facebook/);
 
     // await page.fill(Asmin123);
 

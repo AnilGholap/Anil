@@ -1,17 +1,13 @@
 import {test,expect} from '@playwright/test';
-import { logInPage } from '../POM/Facebook_logInPage';
+import { LogInPage } from '../POM/OrangeHRMLogInPage';
 
 test("Page Object Module", async({page})=>{
 
-    const login = new logInPage(page);
+    const login = new LogInPage(page);
 
-    login.getURL();
-    await page.waitForTimeout(3000);
-
-    login.logIn("Admin", "admin123");
-    await page.waitForTimeout(13000);
-
-    // loginPage.
+    await login.goto();
+    await login.logIn("Admin", "admin123");
+    await expect(page).toHaveURL(/dashboard\/index/);
 
 
 

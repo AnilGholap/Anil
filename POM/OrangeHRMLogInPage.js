@@ -1,4 +1,4 @@
-export class LogInPag{
+export class LogInPage{
 
     constructor(page){
 
@@ -12,7 +12,16 @@ export class LogInPag{
 
     }
 
-    async gottopage(){
-        
+    async goto(){
+        await this.page.goto(
+            "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            { waitUntil: "domcontentloaded" }
+        );
+    }
+
+    async logIn(username, password){
+        await this.uID.fill(username);
+        await this.password.fill(password);
+        await this.button.click();
     }
 }

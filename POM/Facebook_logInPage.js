@@ -10,7 +10,7 @@ export class logInPage {
     }
 
     async getURL (){
-        await this.page.goto("https://www.facebook.com/");
+        await this.page.goto("https://www.facebook.com/", { waitUntil: "domcontentloaded" });
         
     }
 
