@@ -13,7 +13,7 @@ test ("Second TC", async({page})=>{
     console.log("Navigated to Facebook Page");
     
     await page.goBack();
-    console.log("Navigated to OrangeHRM");
+    console.log("Navigated to OrangeHRM Page");
 
     await page.reload();
     console.log("Page reloaded-OrangeHRM");
