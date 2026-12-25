@@ -16,7 +16,7 @@ test ("Second TC", async({page})=>{
     console.log("Navigated to OrangeHRM Page");
 
     await page.reload();
-    console.log("Page reloaded-OrangeHRM");
+    console.log("Page reloaded-OrangeHRMCOMMIT007git");
 
     await page.goForward();
     console.log("Facebook Page Displayed");
