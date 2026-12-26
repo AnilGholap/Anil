@@ -143,7 +143,7 @@ test("getByRole() - Radio Button", async ({ page }) => {
     await page.goto("https://demo.automationtesting.in/Register.html");
 
     // Select Male radio button
-    await page.getByRole("radio", { name: "Male" }).check();
+    await page.getByRole("radio", { name: "Male", exact: true }).check();
 
     // Verify Male radio button is selected
     await expect(

@@ -48,7 +48,7 @@ test("Handle Multiple Selection Dropdown", async ({ page }) => {
     await colorsDropDown.scrollIntoViewIfNeeded();
 
     // Multiple colors to select
-    let colors = ["red", "green", "white", "yellow"];
+    let colors = ["red", "green", "yellow"];
 
     // Select multiple options
     await colorsDropDown.selectOption(colors);

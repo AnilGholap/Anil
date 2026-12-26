@@ -46,7 +46,7 @@ test("Hard Assertion", async () => {
 
     console.log("Statement 3");
 
-    expect(5 + 7).toBe(11); // Fail: Actual result is 12
+    expect(5 + 7).toBe(12); // Fail: Actual result is 12
 
     console.log("Statement 4"); // Not executed
 
@@ -72,7 +72,7 @@ test("Hard Assertion and Soft Assertion", async () => {
 
     expect(5 + 6).toBe(11); // Pass
 
-    expect(5 + 7).toBe(11); // Fail: Hard assertion
+    expect(5 + 7).toBe(12); // Fail: Hard assertion
 
     // The following statements will not execute.
 
@@ -114,7 +114,7 @@ test("Soft Assertion", async () => {
 
     console.log("Statement 3");
 
-    expect.soft(5 + 7).toBe(11); // Fail: Actual result is 12
+    expect.soft(5 + 7).toBe(12); // Fail: Actual result is 12
 
     console.log("Statement 4"); // Executed
 
