@@ -37,7 +37,7 @@ test("Handle Double Click", async ({ page }) => {
 // 2. HANDLE MOUSE HOVER
 // ======================================================
 
-test("Mouse Hover", async ({ page }) => {
+test.only("Mouse Hover", async ({ page }) => {
 
     // Open the application
     await page.goto("https://www.amazon.in/");

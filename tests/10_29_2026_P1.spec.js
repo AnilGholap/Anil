@@ -19,8 +19,8 @@ test ("My Third TC", async({page})=>{
     await page.locator('//span[text() = "Log in"]').click();
     await page.waitForTimeout(2000);
 
-    let loc =await page.locator('//span[text() = "Log in to Facebook"]')
-    await expect(loc).toBeVisible;
+    let loc = page.locator('//span[text() = "Log in to Facebook"]')
+     expect(loc).toBeVisible;
     console.log("Completed");
     
 
