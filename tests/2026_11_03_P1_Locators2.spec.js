@@ -225,13 +225,13 @@ test("Using getByTestId()", async ({ page }) => {
     await page.goto("https://www.saucedemo.com/");
 
     // Enter username
-    await page.getByTestId("user-name").fill("standard_user");
+    await page.locator("#user-name").fill("standard_user");
 
     // Enter password
-    await page.getByTestId("password").fill("secret_sauce");
+    await page.locator("#password").fill("secret_sauce");
 
     // Click Login
-    await page.getByTestId("login-button").click();
+    await page.locator("#login-button").click();
 
     // Verify Products heading
     await expect(

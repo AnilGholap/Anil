@@ -32,7 +32,7 @@ test("Get all opend windows", async ({ browser }) => {
 });
 
 
-test.skip("WindwHanding - seprate window", async ({ page }) => {
+test("Windows Handling - Separate Window", async ({ page }) => {
 
     await page.goto("https://demo.automationtesting.in/Windows.html");
 
