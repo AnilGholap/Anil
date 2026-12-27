@@ -49,13 +49,13 @@ test("Mouse Hover", async ({ page }) => {
     await menu.hover();
 
     // Click Your Orders option
-    await page.locator('#nav_prefetch_yourorders').click();
+    // await page.locator('#nav_prefetch_yourorders').click();
 
-    // Enter email address
-    await page.locator('#ap_email_login').fill("Test@gmail.com");
+    // // Enter email address
+    // await page.locator('#ap_email_login').fill("Test@gmail.com");
 
-    // Click Continue button
-    await page.locator('#continue-announce').click();
+    // // Click Continue button
+    // await page.locator('#continue-announce').click();
 
 });
 

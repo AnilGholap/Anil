@@ -147,7 +147,7 @@ test("getByRole() - Radio Button", async ({ page }) => {
 
     // Verify Male radio button is selected
     await expect(
-        page.getByRole("radio", { name: "Male" })
+        page.getByRole("radio", { name: "Male" , exact: true })
     ).toBeChecked();
 
 });

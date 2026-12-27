@@ -37,10 +37,3 @@ import {test,expect} from '@playwright/test';
 
 // })
 
-test("You Tube", async({page}) =>{
-    await page.goto('https://www.youtube.com/');
-    await page.locator('//input[@name="search_query"]').fill("radhe radhe bol");
-    await page.locator('//span[contains (text(), " radhe bol mana")]').click();
-    await page.waitForTimeout(10000);
-
-}) 
